@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="110dp"
+    android:layout_marginBottom="16dp"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="8dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Background -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/trophy"
+            android:scaleType="centerCrop"/>
+
+        <!-- Dark overlay -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#66000000"/>
+
+        <!-- Icon -->
+        <ImageView
+            android:id="@+id/imgSport"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_margin="16dp"
+            android:src="@drawable/bg_circle_light"
+            android:background="@drawable/bg_circle_border"
+            android:padding="8dp"/>
+
+        <!-- Team Name -->
+        <TextView
+            android:id="@+id/txtTeamName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/imgSport"
+            android:layout_marginTop="18dp"
+            android:text="Blue House"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <!-- Sport Type -->
+        <TextView
+            android:id="@+id/txtSportType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtTeamName"
+            android:layout_toEndOf="@id/imgSport"
+            android:text="Cricket"
+            android:textColor="#DDDDDD"
+            android:textSize="12sp"/>
+
+        <!-- View Details Button -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnViewDetails"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16dp"
+            android:text="View Details"
+            android:textAllCaps="false"
+            android:textSize="12sp"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_button"/>
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

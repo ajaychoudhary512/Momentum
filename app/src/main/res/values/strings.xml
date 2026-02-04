@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Momentum - Sports Club Management</string>
+    <string name="login_with_facebook" />
+    <string name="login_with_google" />
+</resources>

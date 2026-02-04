@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:title="Dashboard"
+        android:icon="@drawable/ic_dashboard"/>
+
+    <item
+        android:id="@+id/nav_members"
+        android:title="Tournaments"
+        android:icon="@drawable/ic_event"/>
+
+    <item
+        android:id="@+id/nav_sports"
+        android:title="Sports"
+        android:icon="@drawable/ic_sports"/>
+
+    <item
+        android:id="@+id/nav_teams"
+        android:title="Teams"
+        android:icon="@drawable/ic_team"/>
+
+    <item
+        android:id="@+id/nav_profile"
+        android:title="My Profile"
+        android:icon="@drawable/ic_group"/>
+</menu>
